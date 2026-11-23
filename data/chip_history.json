@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "seasons": [
   2026
  ],
@@ -202,6 +202,47 @@
       {
        "season": 2026,
        "value": 10.0,
+       "who": null
+      }
+     ],
+     "seasons": 1
+    }
+   }
+  },
+  {
+   "track": "Las Vegas",
+   "name": "Las Vegas Grand Prix",
+   "round": 21,
+   "sprint": false,
+   "chips": {
+    "3x": {
+     "median": 60.0,
+     "values": [
+      {
+       "season": 2026,
+       "value": 60.0,
+       "who": "VER P1 to P1"
+      }
+     ],
+     "seasons": 1
+    },
+    "Limitless": {
+     "median": 101.0,
+     "values": [
+      {
+       "season": 2026,
+       "value": 101.0,
+       "who": null
+      }
+     ],
+     "seasons": 1
+    },
+    "No Negative": {
+     "median": 10.2,
+     "values": [
+      {
+       "season": 2026,
+       "value": 10.2,
        "who": null
       }
      ],

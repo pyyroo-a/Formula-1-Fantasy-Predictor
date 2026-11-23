@@ -752,5 +752,47 @@
       "Aston Martin": 3.9,
       "Cadillac": 3.0
     }
+  },
+  "22": {
+    "drivers": {
+      "GAS": 9.0,
+      "COL": 7.6,
+      "ALO": 4.2,
+      "STR": 3.0,
+      "BOR": 7.0,
+      "HUL": 7.0,
+      "PER": 3.0,
+      "BOT": 3.0,
+      "HAM": 25.4,
+      "LEC": 24.9,
+      "OCO": 10.1,
+      "HIR": 6.6,
+      "CAM": 4.8,
+      "BEA": 4.4,
+      "NOR": 26.3,
+      "PIA": 22.8,
+      "ANT": 27.7,
+      "RUS": 27.1,
+      "LAW": 12.3,
+      "TSU": 9.7,
+      "LIN": 8.8,
+      "VER": 29.4,
+      "HAD": 16.7,
+      "SAI": 8.4,
+      "ALB": 3.8
+    },
+    "constructors": {
+      "Mercedes": 34.0,
+      "Red Bull Racing": 33.9,
+      "McLaren": 33.6,
+      "Ferrari": 29.4,
+      "Racing Bulls": 18.9,
+      "Alpine": 18.2,
+      "Williams": 13.8,
+      "Audi": 12.8,
+      "Haas F1 Team": 12.0,
+      "Aston Martin": 3.3,
+      "Cadillac": 3.0
+    }
   }
 }

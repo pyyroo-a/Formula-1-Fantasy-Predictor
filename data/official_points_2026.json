@@ -4942,5 +4942,269 @@
     "Cadillac": 3.0
    }
   }
+ },
+ "21": {
+  "drivers": {
+   "GAS": {
+    "points": 26.0,
+    "qualifying": 2.0,
+    "race": 24.0,
+    "sprint": 0.0
+   },
+   "COL": {
+    "points": 22.0,
+    "qualifying": 1.0,
+    "race": 21.0,
+    "sprint": 0.0
+   },
+   "ALO": {
+    "points": 14.0,
+    "qualifying": 0.0,
+    "race": 14.0,
+    "sprint": 0.0
+   },
+   "STR": {
+    "points": 22.0,
+    "qualifying": 0.0,
+    "race": 22.0,
+    "sprint": 0.0
+   },
+   "HUL": {
+    "points": 11.0,
+    "qualifying": 0.0,
+    "race": 11.0,
+    "sprint": 0.0
+   },
+   "BOR": {
+    "points": 14.0,
+    "qualifying": 0.0,
+    "race": 14.0,
+    "sprint": 0.0
+   },
+   "PER": {
+    "points": -17.0,
+    "qualifying": 0.0,
+    "race": -17.0,
+    "sprint": 0.0
+   },
+   "BOT": {
+    "points": 17.0,
+    "qualifying": 0.0,
+    "race": 17.0,
+    "sprint": 0.0
+   },
+   "HAM": {
+    "points": 33.0,
+    "qualifying": 0.0,
+    "race": 33.0,
+    "sprint": 0.0
+   },
+   "LEC": {
+    "points": 13.0,
+    "qualifying": 0.0,
+    "race": 13.0,
+    "sprint": 0.0
+   },
+   "OCO": {
+    "points": 0.0,
+    "qualifying": 0.0,
+    "race": 0.0,
+    "sprint": 0.0
+   },
+   "HIR": {
+    "points": 0.0,
+    "qualifying": 0.0,
+    "race": 0.0,
+    "sprint": 0.0
+   },
+   "CAM": {
+    "points": 6.0,
+    "qualifying": 0.0,
+    "race": 6.0,
+    "sprint": 0.0
+   },
+   "BEA": {
+    "points": 20.0,
+    "qualifying": -5.0,
+    "race": 25.0,
+    "sprint": 0.0
+   },
+   "NOR": {
+    "points": 46.0,
+    "qualifying": 7.0,
+    "race": 39.0,
+    "sprint": 0.0
+   },
+   "PIA": {
+    "points": 57.0,
+    "qualifying": 4.0,
+    "race": 53.0,
+    "sprint": 0.0
+   },
+   "ANT": {
+    "points": 43.0,
+    "qualifying": 10.0,
+    "race": 33.0,
+    "sprint": 0.0
+   },
+   "RUS": {
+    "points": 23.0,
+    "qualifying": 8.0,
+    "race": 15.0,
+    "sprint": 0.0
+   },
+   "LAW": {
+    "points": 10.0,
+    "qualifying": 3.0,
+    "race": 7.0,
+    "sprint": 0.0
+   },
+   "TSU": {
+    "points": 0.0,
+    "qualifying": 0.0,
+    "race": 0.0,
+    "sprint": 0.0
+   },
+   "LIN": {
+    "points": -11.0,
+    "qualifying": 5.0,
+    "race": -16.0,
+    "sprint": 0.0
+   },
+   "VER": {
+    "points": 60.0,
+    "qualifying": 9.0,
+    "race": 51.0,
+    "sprint": 0.0
+   },
+   "HAD": {
+    "points": 9.0,
+    "qualifying": 6.0,
+    "race": 3.0,
+    "sprint": 0.0
+   },
+   "SAI": {
+    "points": 27.0,
+    "qualifying": 0.0,
+    "race": 27.0,
+    "sprint": 0.0
+   },
+   "ALB": {
+    "points": -20.0,
+    "qualifying": 0.0,
+    "race": -20.0,
+    "sprint": 0.0
+   }
+  },
+  "constructors": {
+   "Mercedes": {
+    "points": 78.0,
+    "qualifying": 28.0,
+    "race": 50.0,
+    "sprint": 0.0
+   },
+   "Red Bull Racing": {
+    "points": 74.0,
+    "qualifying": 25.0,
+    "race": 49.0,
+    "sprint": 0.0
+   },
+   "McLaren": {
+    "points": 113.0,
+    "qualifying": 21.0,
+    "race": 92.0,
+    "sprint": 0.0
+   },
+   "Ferrari": {
+    "points": 51.0,
+    "qualifying": 3.0,
+    "race": 48.0,
+    "sprint": 0.0
+   },
+   "Racing Bulls": {
+    "points": 19.0,
+    "qualifying": 18.0,
+    "race": 1.0,
+    "sprint": 0.0
+   },
+   "Alpine": {
+    "points": 58.0,
+    "qualifying": 13.0,
+    "race": 45.0,
+    "sprint": 0.0
+   },
+   "Williams": {
+    "points": 10.0,
+    "qualifying": 3.0,
+    "race": 7.0,
+    "sprint": 0.0
+   },
+   "Audi": {
+    "points": 33.0,
+    "qualifying": 3.0,
+    "race": 30.0,
+    "sprint": 0.0
+   },
+   "Haas F1 Team": {
+    "points": 25.0,
+    "qualifying": -6.0,
+    "race": 31.0,
+    "sprint": 0.0
+   },
+   "Aston Martin": {
+    "points": 40.0,
+    "qualifying": -1.0,
+    "race": 41.0,
+    "sprint": 0.0
+   },
+   "Cadillac": {
+    "points": 1.0,
+    "qualifying": -1.0,
+    "race": 2.0,
+    "sprint": 0.0
+   }
+  },
+  "prices": {
+   "drivers": {
+    "GAS": 8.4,
+    "COL": 7.0,
+    "ALO": 4.8,
+    "STR": 3.0,
+    "HUL": 7.2,
+    "BOR": 6.4,
+    "PER": 3.6,
+    "BOT": 3.0,
+    "HAM": 25.1,
+    "LEC": 25.0,
+    "OCO": 10.1,
+    "HIR": 6.6,
+    "CAM": 5.4,
+    "BEA": 5.0,
+    "NOR": 26.0,
+    "PIA": 22.7,
+    "ANT": 27.6,
+    "RUS": 27.2,
+    "LAW": 11.7,
+    "TSU": 9.7,
+    "LIN": 9.4,
+    "VER": 29.1,
+    "HAD": 16.5,
+    "SAI": 7.8,
+    "ALB": 4.4
+   },
+   "constructors": {
+    "Mercedes": 34.0,
+    "Red Bull Racing": 33.6,
+    "McLaren": 33.3,
+    "Ferrari": 29.1,
+    "Racing Bulls": 18.3,
+    "Alpine": 17.6,
+    "Williams": 13.2,
+    "Audi": 12.2,
+    "Haas F1 Team": 12.2,
+    "Aston Martin": 3.9,
+    "Cadillac": 3.0
+   }
+  }
  }
 }
