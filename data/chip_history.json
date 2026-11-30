@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "seasons": [
   2026
  ],
@@ -243,6 +243,47 @@
       {
        "season": 2026,
        "value": 10.2,
+       "who": null
+      }
+     ],
+     "seasons": 1
+    }
+   }
+  },
+  {
+   "track": "Lusail",
+   "name": "Qatar Grand Prix",
+   "round": 22,
+   "sprint": false,
+   "chips": {
+    "3x": {
+     "median": 47.0,
+     "values": [
+      {
+       "season": 2026,
+       "value": 47.0,
+       "who": "ANT P2 to P1"
+      }
+     ],
+     "seasons": 1
+    },
+    "Limitless": {
+     "median": 102.0,
+     "values": [
+      {
+       "season": 2026,
+       "value": 102.0,
+       "who": null
+      }
+     ],
+     "seasons": 1
+    },
+    "No Negative": {
+     "median": 17.2,
+     "values": [
+      {
+       "season": 2026,
+       "value": 17.2,
        "who": null
       }
      ],
