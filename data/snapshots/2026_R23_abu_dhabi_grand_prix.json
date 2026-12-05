@@ -1,0 +1,1294 @@
+{
+  "year": 2026,
+  "race_name": "Abu Dhabi Grand Prix",
+  "round": 23,
+  "session_used": "FP3",
+  "lap_source": "laps",
+  "locked_at": "2026-12-05T13:15:42.508260+00:00",
+  "source": "auto",
+  "built_after_quali_start": false,
+  "teams": [
+    {
+      "drivers": [
+        {
+          "Abbreviation": "PIA",
+          "TeamName": "McLaren",
+          "GridPosition": 3,
+          "Predicted": 3.0,
+          "FantasyValue": 27.0,
+          "Price": 23.1,
+          "PickCategory": "Safe",
+          "DNFProb": 0.065,
+          "Confidence": "medium",
+          "ConfidenceReason": "P3 in FP3. Teammate NOR P1 backs it up and steady all weekend. But only 0.042s from the next car."
+        },
+        {
+          "Abbreviation": "HAD",
+          "TeamName": "Red Bull Racing",
+          "GridPosition": 6,
+          "Predicted": 6.1,
+          "FantasyValue": 15.5,
+          "Price": 16.9,
+          "PickCategory": "Value",
+          "DNFProb": 0.076,
+          "Confidence": "medium",
+          "ConfidenceReason": "P6 in FP3. Teammate VER P4 backs it up and steady all weekend. But only 0.021s from the next car."
+        },
+        {
+          "Abbreviation": "LIN",
+          "TeamName": "Racing Bulls",
+          "GridPosition": 9,
+          "Predicted": 9.2,
+          "FantasyValue": 5.0,
+          "Price": 8.2,
+          "PickCategory": "Risk",
+          "DNFProb": 0.139,
+          "Confidence": "medium",
+          "ConfidenceReason": "P9 in FP3. Teammate LAW P11 backs it up and 0.115s clear of the next car. But moved around between sessions (P9 to P16)."
+        },
+        {
+          "Abbreviation": "BOR",
+          "TeamName": "Audi",
+          "GridPosition": 10,
+          "Predicted": 10.2,
+          "FantasyValue": 2.5,
+          "Price": 7.6,
+          "PickCategory": "Risk",
+          "DNFProb": 0.107,
+          "Confidence": "medium",
+          "ConfidenceReason": "P10 in FP3. Teammate HUL P12 backs it up and 0.115s clear of the next car. But moved around between sessions (P10 to P14)."
+        },
+        {
+          "Abbreviation": "HUL",
+          "TeamName": "Audi",
+          "GridPosition": 12,
+          "Predicted": 12.2,
+          "FantasyValue": 0.0,
+          "Price": 7.2,
+          "PickCategory": "Risk",
+          "DNFProb": 0.173,
+          "Confidence": "low",
+          "ConfidenceReason": "P12 in FP3. Teammate BOR P10 backs it up. But moved around between sessions (P10 to P15) and only 0.005s from the next car."
+        }
+      ],
+      "constructors": [
+        {
+          "name": "McLaren",
+          "price": 33.9,
+          "score": 78.5,
+          "dnf_risk": 0.13,
+          "double_dnf_risk": 0.005
+        },
+        {
+          "name": "Cadillac",
+          "price": 3.0,
+          "score": 0.0,
+          "dnf_risk": null,
+          "double_dnf_risk": null
+        }
+      ],
+      "total_cost": 99.9,
+      "budget_remaining": 0.1,
+      "total_score": 128.5,
+      "boost_pick": {
+        "Abbreviation": "PIA",
+        "TeamName": "McLaren",
+        "GridPosition": 3,
+        "Predicted": 3.0,
+        "FantasyValue": 27.0,
+        "reason": "Starting P3 (Q3), predicted P3: front row, qualifying points already banked, safest 2x",
+        "alternatives": [
+          "HAD",
+          "LIN"
+        ],
+        "Confidence": "medium",
+        "ConfidenceReason": "P3 in FP3. Teammate NOR P1 backs it up and steady all weekend. But only 0.042s from the next car."
+      },
+      "chips": {
+        "my_team_score": 112.5,
+        "limitless": {
+          "gain": 167.0,
+          "recommendation": "PLAY"
+        },
+        "wildcard": {
+          "gain": 16.0,
+          "recommendation": "CONSIDER"
+        },
+        "x3_boost": {
+          "gain": 27.0,
+          "target": "PIA",
+          "recommendation": "CONSIDER"
+        },
+        "final_fix": {
+          "riskiest_driver": "HUL",
+          "recommendation": "POST-QUALI"
+        },
+        "no_negative": {
+          "gain": 32.8,
+          "points_at_risk": 32.8,
+          "expected_dnfs": 0.56,
+          "is_high_attrition": false,
+          "reason": "About 0.6 expected retirements across your 5 drivers and 1.1 across your constructors' 4 cars.",
+          "recommendation": "PLAY"
+        },
+        "autopilot": {
+          "recommendation": "SAVE"
+        }
+      }
+    },
+    {
+      "drivers": [
+        {
+          "Abbreviation": "NOR",
+          "TeamName": "McLaren",
+          "GridPosition": 1,
+          "Predicted": 1.0,
+          "FantasyValue": 40.0,
+          "Price": 26.6,
+          "PickCategory": "Safe",
+          "DNFProb": 0.069,
+          "Confidence": "high",
+          "ConfidenceReason": "P1 in FP3. Teammate PIA P3 backs it up, steady all weekend and 0.160s clear of the next car."
+        },
+        {
+          "Abbreviation": "LIN",
+          "TeamName": "Racing Bulls",
+          "GridPosition": 9,
+          "Predicted": 9.2,
+          "FantasyValue": 5.0,
+          "Price": 8.2,
+          "PickCategory": "Risk",
+          "DNFProb": 0.139,
+          "Confidence": "medium",
+          "ConfidenceReason": "P9 in FP3. Teammate LAW P11 backs it up and 0.115s clear of the next car. But moved around between sessions (P9 to P16)."
+        },
+        {
+          "Abbreviation": "BOR",
+          "TeamName": "Audi",
+          "GridPosition": 10,
+          "Predicted": 10.2,
+          "FantasyValue": 2.5,
+          "Price": 7.6,
+          "PickCategory": "Risk",
+          "DNFProb": 0.107,
+          "Confidence": "medium",
+          "ConfidenceReason": "P10 in FP3. Teammate HUL P12 backs it up and 0.115s clear of the next car. But moved around between sessions (P10 to P14)."
+        },
+        {
+          "Abbreviation": "LAW",
+          "TeamName": "Racing Bulls",
+          "GridPosition": 11,
+          "Predicted": 11.1,
+          "FantasyValue": 0.0,
+          "Price": 12.1,
+          "PickCategory": "Risk",
+          "DNFProb": 0.091,
+          "Confidence": "low",
+          "ConfidenceReason": "P11 in FP3. Teammate LIN P9 backs it up. But moved around between sessions (P11 to P14) and only 0.005s from the next car."
+        },
+        {
+          "Abbreviation": "HUL",
+          "TeamName": "Audi",
+          "GridPosition": 12,
+          "Predicted": 12.2,
+          "FantasyValue": 0.0,
+          "Price": 7.2,
+          "PickCategory": "Risk",
+          "DNFProb": 0.173,
+          "Confidence": "low",
+          "ConfidenceReason": "P12 in FP3. Teammate BOR P10 backs it up. But moved around between sessions (P10 to P15) and only 0.005s from the next car."
+        }
+      ],
+      "constructors": [
+        {
+          "name": "McLaren",
+          "price": 33.9,
+          "score": 78.5,
+          "dnf_risk": 0.13,
+          "double_dnf_risk": 0.005
+        },
+        {
+          "name": "Cadillac",
+          "price": 3.0,
+          "score": 0.0,
+          "dnf_risk": null,
+          "double_dnf_risk": null
+        }
+      ],
+      "total_cost": 98.6,
+      "budget_remaining": 1.4,
+      "total_score": 126.0,
+      "boost_pick": {
+        "Abbreviation": "NOR",
+        "TeamName": "McLaren",
+        "GridPosition": 1,
+        "Predicted": 1.0,
+        "FantasyValue": 40.0,
+        "reason": "Starting P1 (Q3), predicted P1: front row, qualifying points already banked, safest 2x",
+        "alternatives": [
+          "LIN",
+          "BOR"
+        ],
+        "Confidence": "high",
+        "ConfidenceReason": "P1 in FP3. Teammate PIA P3 backs it up, steady all weekend and 0.160s clear of the next car."
+      },
+      "chips": {
+        "my_team_score": 110.0,
+        "limitless": {
+          "gain": 169.5,
+          "recommendation": "PLAY"
+        },
+        "wildcard": {
+          "gain": 18.5,
+          "recommendation": "CONSIDER"
+        },
+        "x3_boost": {
+          "gain": 40.0,
+          "target": "NOR",
+          "recommendation": "PLAY"
+        },
+        "final_fix": {
+          "riskiest_driver": "LAW",
+          "recommendation": "POST-QUALI"
+        },
+        "no_negative": {
+          "gain": 33.2,
+          "points_at_risk": 33.2,
+          "expected_dnfs": 0.58,
+          "is_high_attrition": false,
+          "reason": "About 0.6 expected retirements across your 5 drivers and 1.1 across your constructors' 4 cars.",
+          "recommendation": "PLAY"
+        },
+        "autopilot": {
+          "recommendation": "SAVE"
+        }
+      }
+    },
+    {
+      "drivers": [
+        {
+          "Abbreviation": "NOR",
+          "TeamName": "McLaren",
+          "GridPosition": 1,
+          "Predicted": 1.0,
+          "FantasyValue": 40.0,
+          "Price": 26.6,
+          "PickCategory": "Safe",
+          "DNFProb": 0.069,
+          "Confidence": "high",
+          "ConfidenceReason": "P1 in FP3. Teammate PIA P3 backs it up, steady all weekend and 0.160s clear of the next car."
+        },
+        {
+          "Abbreviation": "LIN",
+          "TeamName": "Racing Bulls",
+          "GridPosition": 9,
+          "Predicted": 9.2,
+          "FantasyValue": 5.0,
+          "Price": 8.2,
+          "PickCategory": "Risk",
+          "DNFProb": 0.139,
+          "Confidence": "medium",
+          "ConfidenceReason": "P9 in FP3. Teammate LAW P11 backs it up and 0.115s clear of the next car. But moved around between sessions (P9 to P16)."
+        },
+        {
+          "Abbreviation": "BOR",
+          "TeamName": "Audi",
+          "GridPosition": 10,
+          "Predicted": 10.2,
+          "FantasyValue": 2.5,
+          "Price": 7.6,
+          "PickCategory": "Risk",
+          "DNFProb": 0.107,
+          "Confidence": "medium",
+          "ConfidenceReason": "P10 in FP3. Teammate HUL P12 backs it up and 0.115s clear of the next car. But moved around between sessions (P10 to P14)."
+        },
+        {
+          "Abbreviation": "GAS",
+          "TeamName": "Alpine",
+          "GridPosition": 13,
+          "Predicted": 13.2,
+          "FantasyValue": 0.0,
+          "Price": 9.6,
+          "PickCategory": "Risk",
+          "DNFProb": 0.124,
+          "Confidence": "low",
+          "ConfidenceReason": "P13 in FP3. Teammate COL P14 backs it up. But moved around between sessions (P9 to P13) and only 0.047s from the next car."
+        },
+        {
+          "Abbreviation": "COL",
+          "TeamName": "Alpine",
+          "GridPosition": 14,
+          "Predicted": 14.2,
+          "FantasyValue": 0.0,
+          "Price": 8.2,
+          "PickCategory": "Risk",
+          "DNFProb": 0.158,
+          "Confidence": "medium",
+          "ConfidenceReason": "P14 in FP3. Teammate GAS P13 backs it up and 0.077s clear of the next car. But moved around between sessions (P13 to P16)."
+        }
+      ],
+      "constructors": [
+        {
+          "name": "McLaren",
+          "price": 33.9,
+          "score": 78.5,
+          "dnf_risk": 0.13,
+          "double_dnf_risk": 0.005
+        },
+        {
+          "name": "Cadillac",
+          "price": 3.0,
+          "score": 0.0,
+          "dnf_risk": null,
+          "double_dnf_risk": null
+        }
+      ],
+      "total_cost": 97.1,
+      "budget_remaining": 2.9,
+      "total_score": 126.0,
+      "boost_pick": {
+        "Abbreviation": "NOR",
+        "TeamName": "McLaren",
+        "GridPosition": 1,
+        "Predicted": 1.0,
+        "FantasyValue": 40.0,
+        "reason": "Starting P1 (Q3), predicted P1: front row, qualifying points already banked, safest 2x",
+        "alternatives": [
+          "LIN",
+          "BOR"
+        ],
+        "Confidence": "high",
+        "ConfidenceReason": "P1 in FP3. Teammate PIA P3 backs it up, steady all weekend and 0.160s clear of the next car."
+      },
+      "chips": {
+        "my_team_score": 110.0,
+        "limitless": {
+          "gain": 169.5,
+          "recommendation": "PLAY"
+        },
+        "wildcard": {
+          "gain": 18.5,
+          "recommendation": "CONSIDER"
+        },
+        "x3_boost": {
+          "gain": 40.0,
+          "target": "NOR",
+          "recommendation": "PLAY"
+        },
+        "final_fix": {
+          "riskiest_driver": "GAS",
+          "recommendation": "POST-QUALI"
+        },
+        "no_negative": {
+          "gain": 33.5,
+          "points_at_risk": 33.5,
+          "expected_dnfs": 0.6,
+          "is_high_attrition": false,
+          "reason": "About 0.6 expected retirements across your 5 drivers and 1.1 across your constructors' 4 cars.",
+          "recommendation": "PLAY"
+        },
+        "autopilot": {
+          "recommendation": "SAVE"
+        }
+      }
+    }
+  ],
+  "finishes": [
+    {
+      "abbreviation": "VER",
+      "team": "Red Bull Racing",
+      "model_pos": 1,
+      "baseline_pos": 4,
+      "delta": 3
+    },
+    {
+      "abbreviation": "NOR",
+      "team": "McLaren",
+      "model_pos": 2,
+      "baseline_pos": 1,
+      "delta": -1
+    },
+    {
+      "abbreviation": "RUS",
+      "team": "Mercedes",
+      "model_pos": 3,
+      "baseline_pos": 2,
+      "delta": -1
+    },
+    {
+      "abbreviation": "PIA",
+      "team": "McLaren",
+      "model_pos": 4,
+      "baseline_pos": 3,
+      "delta": -1
+    },
+    {
+      "abbreviation": "ANT",
+      "team": "Mercedes",
+      "model_pos": 5,
+      "baseline_pos": 5,
+      "delta": 0
+    },
+    {
+      "abbreviation": "HAM",
+      "team": "Ferrari",
+      "model_pos": 6,
+      "baseline_pos": 7,
+      "delta": 1
+    },
+    {
+      "abbreviation": "LEC",
+      "team": "Ferrari",
+      "model_pos": 7,
+      "baseline_pos": 8,
+      "delta": 1
+    },
+    {
+      "abbreviation": "HAD",
+      "team": "Red Bull Racing",
+      "model_pos": 8,
+      "baseline_pos": 6,
+      "delta": -2
+    },
+    {
+      "abbreviation": "BOR",
+      "team": "Audi",
+      "model_pos": 9,
+      "baseline_pos": 10,
+      "delta": 1
+    },
+    {
+      "abbreviation": "LIN",
+      "team": "Racing Bulls",
+      "model_pos": 10,
+      "baseline_pos": 9,
+      "delta": -1
+    },
+    {
+      "abbreviation": "HUL",
+      "team": "Audi",
+      "model_pos": 11,
+      "baseline_pos": 12,
+      "delta": 1
+    },
+    {
+      "abbreviation": "LAW",
+      "team": "Racing Bulls",
+      "model_pos": 12,
+      "baseline_pos": 11,
+      "delta": -1
+    },
+    {
+      "abbreviation": "BEA",
+      "team": "Haas F1 Team",
+      "model_pos": 13,
+      "baseline_pos": 16,
+      "delta": 3
+    },
+    {
+      "abbreviation": "SAI",
+      "team": "Williams",
+      "model_pos": 14,
+      "baseline_pos": 15,
+      "delta": 1
+    },
+    {
+      "abbreviation": "ALO",
+      "team": "Aston Martin",
+      "model_pos": 15,
+      "baseline_pos": 19,
+      "delta": 4
+    },
+    {
+      "abbreviation": "COL",
+      "team": "Alpine",
+      "model_pos": 16,
+      "baseline_pos": 14,
+      "delta": -2
+    },
+    {
+      "abbreviation": "GAS",
+      "team": "Alpine",
+      "model_pos": 17,
+      "baseline_pos": 13,
+      "delta": -4
+    },
+    {
+      "abbreviation": "STR",
+      "team": "Aston Martin",
+      "model_pos": 18,
+      "baseline_pos": 20,
+      "delta": 2
+    },
+    {
+      "abbreviation": "CAM",
+      "team": "Haas F1 Team",
+      "model_pos": 19,
+      "baseline_pos": 18,
+      "delta": -1
+    },
+    {
+      "abbreviation": "ALB",
+      "team": "Williams",
+      "model_pos": 20,
+      "baseline_pos": 17,
+      "delta": -3
+    },
+    {
+      "abbreviation": "PER",
+      "team": "Cadillac",
+      "model_pos": 21,
+      "baseline_pos": 22,
+      "delta": 1
+    },
+    {
+      "abbreviation": "BOT",
+      "team": "Cadillac",
+      "model_pos": 22,
+      "baseline_pos": 21,
+      "delta": -1
+    }
+  ],
+  "confidence": {
+    "NOR": {
+      "level": "high",
+      "flags": 0,
+      "reason": "P1 in FP3. Teammate PIA P3 backs it up, steady all weekend and 0.160s clear of the next car."
+    },
+    "RUS": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P2 in FP3. Steady all weekend. But teammate ANT was P5 and only 0.042s from the next car."
+    },
+    "PIA": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P3 in FP3. Teammate NOR P1 backs it up and steady all weekend. But only 0.042s from the next car."
+    },
+    "VER": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P4 in FP3. Teammate HAD P6 backs it up and 0.051s clear of the next car. But moved around between sessions (P1 to P4)."
+    },
+    "ANT": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P5 in FP3. Steady all weekend. But teammate RUS was P2 and only 0.048s from the next car."
+    },
+    "HAD": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P6 in FP3. Teammate VER P4 backs it up and steady all weekend. But only 0.021s from the next car."
+    },
+    "HAM": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P7 in FP3. Teammate LEC P8 backs it up. But moved around between sessions (P4 to P8) and only 0.021s from the next car."
+    },
+    "LEC": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P8 in FP3. Teammate HAM P7 backs it up and 0.107s clear of the next car. But moved around between sessions (P3 to P8)."
+    },
+    "LIN": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P9 in FP3. Teammate LAW P11 backs it up and 0.115s clear of the next car. But moved around between sessions (P9 to P16)."
+    },
+    "BOR": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P10 in FP3. Teammate HUL P12 backs it up and 0.115s clear of the next car. But moved around between sessions (P10 to P14)."
+    },
+    "LAW": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P11 in FP3. Teammate LIN P9 backs it up. But moved around between sessions (P11 to P14) and only 0.005s from the next car."
+    },
+    "HUL": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P12 in FP3. Teammate BOR P10 backs it up. But moved around between sessions (P10 to P15) and only 0.005s from the next car."
+    },
+    "GAS": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P13 in FP3. Teammate COL P14 backs it up. But moved around between sessions (P9 to P13) and only 0.047s from the next car."
+    },
+    "COL": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P14 in FP3. Teammate GAS P13 backs it up and 0.077s clear of the next car. But moved around between sessions (P13 to P16)."
+    },
+    "SAI": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P15 in FP3. Teammate ALB P17 backs it up. But moved around between sessions (P11 to P15) and only 0.026s from the next car."
+    },
+    "BEA": {
+      "level": "low",
+      "flags": 2,
+      "reason": "P16 in FP3. Teammate CAM P18 backs it up. But moved around between sessions (P9 to P16) and only 0.026s from the next car."
+    },
+    "ALB": {
+      "level": "high",
+      "flags": 0,
+      "reason": "P17 in FP3. Teammate SAI P15 backs it up, steady all weekend and 0.188s clear of the next car."
+    },
+    "CAM": {
+      "level": "high",
+      "flags": 0,
+      "reason": "P18 in FP3. Teammate BEA P16 backs it up, steady all weekend and 0.177s clear of the next car."
+    },
+    "ALO": {
+      "level": "high",
+      "flags": 0,
+      "reason": "P19 in FP3. Teammate STR P20 backs it up, steady all weekend and 0.177s clear of the next car."
+    },
+    "STR": {
+      "level": "high",
+      "flags": 0,
+      "reason": "P20 in FP3. Teammate ALO P19 backs it up, steady all weekend and 0.102s clear of the next car."
+    },
+    "BOT": {
+      "level": "high",
+      "flags": 0,
+      "reason": "P21 in FP3. Teammate PER P22 backs it up, steady all weekend and 0.063s clear of the next car."
+    },
+    "PER": {
+      "level": "medium",
+      "flags": 1,
+      "reason": "P22 in FP3. Teammate BOT P21 backs it up and 0.063s clear of the next car. But moved around between sessions (P19 to P22)."
+    }
+  },
+  "pool": {
+    "drivers": [
+      {
+        "Abbreviation": "NOR",
+        "TeamName": "McLaren",
+        "GridPosition": 1,
+        "Predicted": 1.0,
+        "FantasyValue": 40.0,
+        "Price": 26.6,
+        "PickCategory": "Safe",
+        "DNFProb": 0.069,
+        "Confidence": "high",
+        "ConfidenceReason": "P1 in FP3. Teammate PIA P3 backs it up, steady all weekend and 0.160s clear of the next car."
+      },
+      {
+        "Abbreviation": "RUS",
+        "TeamName": "Mercedes",
+        "GridPosition": 2,
+        "Predicted": 1.9,
+        "FantasyValue": 31.5,
+        "Price": 27.2,
+        "PickCategory": "Safe",
+        "DNFProb": 0.055,
+        "Confidence": "low",
+        "ConfidenceReason": "P2 in FP3. Steady all weekend. But teammate ANT was P5 and only 0.042s from the next car."
+      },
+      {
+        "Abbreviation": "PIA",
+        "TeamName": "McLaren",
+        "GridPosition": 3,
+        "Predicted": 3.0,
+        "FantasyValue": 27.0,
+        "Price": 23.1,
+        "PickCategory": "Safe",
+        "DNFProb": 0.065,
+        "Confidence": "medium",
+        "ConfidenceReason": "P3 in FP3. Teammate NOR P1 backs it up and steady all weekend. But only 0.042s from the next car."
+      },
+      {
+        "Abbreviation": "VER",
+        "TeamName": "Red Bull Racing",
+        "GridPosition": 4,
+        "Predicted": 3.9,
+        "FantasyValue": 22.5,
+        "Price": 29.7,
+        "PickCategory": "Value",
+        "DNFProb": 0.083,
+        "Confidence": "medium",
+        "ConfidenceReason": "P4 in FP3. Teammate HAD P6 backs it up and 0.051s clear of the next car. But moved around between sessions (P1 to P4)."
+      },
+      {
+        "Abbreviation": "ANT",
+        "TeamName": "Mercedes",
+        "GridPosition": 5,
+        "Predicted": 4.8,
+        "FantasyValue": 19.0,
+        "Price": 28.0,
+        "PickCategory": "Value",
+        "DNFProb": 0.052,
+        "Confidence": "low",
+        "ConfidenceReason": "P5 in FP3. Steady all weekend. But teammate RUS was P2 and only 0.048s from the next car."
+      },
+      {
+        "Abbreviation": "HAD",
+        "TeamName": "Red Bull Racing",
+        "GridPosition": 6,
+        "Predicted": 6.1,
+        "FantasyValue": 15.5,
+        "Price": 16.9,
+        "PickCategory": "Value",
+        "DNFProb": 0.076,
+        "Confidence": "medium",
+        "ConfidenceReason": "P6 in FP3. Teammate VER P4 backs it up and steady all weekend. But only 0.021s from the next car."
+      },
+      {
+        "Abbreviation": "HAM",
+        "TeamName": "Ferrari",
+        "GridPosition": 7,
+        "Predicted": 6.9,
+        "FantasyValue": 12.0,
+        "Price": 25.5,
+        "PickCategory": "Risk",
+        "DNFProb": 0.058,
+        "Confidence": "low",
+        "ConfidenceReason": "P7 in FP3. Teammate LEC P8 backs it up. But moved around between sessions (P4 to P8) and only 0.021s from the next car."
+      },
+      {
+        "Abbreviation": "LEC",
+        "TeamName": "Ferrari",
+        "GridPosition": 8,
+        "Predicted": 8.0,
+        "FantasyValue": 8.5,
+        "Price": 24.8,
+        "PickCategory": "Risk",
+        "DNFProb": 0.103,
+        "Confidence": "medium",
+        "ConfidenceReason": "P8 in FP3. Teammate HAM P7 backs it up and 0.107s clear of the next car. But moved around between sessions (P3 to P8)."
+      },
+      {
+        "Abbreviation": "LIN",
+        "TeamName": "Racing Bulls",
+        "GridPosition": 9,
+        "Predicted": 9.2,
+        "FantasyValue": 5.0,
+        "Price": 8.2,
+        "PickCategory": "Risk",
+        "DNFProb": 0.139,
+        "Confidence": "medium",
+        "ConfidenceReason": "P9 in FP3. Teammate LAW P11 backs it up and 0.115s clear of the next car. But moved around between sessions (P9 to P16)."
+      },
+      {
+        "Abbreviation": "BOR",
+        "TeamName": "Audi",
+        "GridPosition": 10,
+        "Predicted": 10.2,
+        "FantasyValue": 2.5,
+        "Price": 7.6,
+        "PickCategory": "Risk",
+        "DNFProb": 0.107,
+        "Confidence": "medium",
+        "ConfidenceReason": "P10 in FP3. Teammate HUL P12 backs it up and 0.115s clear of the next car. But moved around between sessions (P10 to P14)."
+      },
+      {
+        "Abbreviation": "LAW",
+        "TeamName": "Racing Bulls",
+        "GridPosition": 11,
+        "Predicted": 11.1,
+        "FantasyValue": 0.0,
+        "Price": 12.1,
+        "PickCategory": "Risk",
+        "DNFProb": 0.091,
+        "Confidence": "low",
+        "ConfidenceReason": "P11 in FP3. Teammate LIN P9 backs it up. But moved around between sessions (P11 to P14) and only 0.005s from the next car."
+      },
+      {
+        "Abbreviation": "HUL",
+        "TeamName": "Audi",
+        "GridPosition": 12,
+        "Predicted": 12.2,
+        "FantasyValue": 0.0,
+        "Price": 7.2,
+        "PickCategory": "Risk",
+        "DNFProb": 0.173,
+        "Confidence": "low",
+        "ConfidenceReason": "P12 in FP3. Teammate BOR P10 backs it up. But moved around between sessions (P10 to P15) and only 0.005s from the next car."
+      },
+      {
+        "Abbreviation": "GAS",
+        "TeamName": "Alpine",
+        "GridPosition": 13,
+        "Predicted": 13.2,
+        "FantasyValue": 0.0,
+        "Price": 9.6,
+        "PickCategory": "Risk",
+        "DNFProb": 0.124,
+        "Confidence": "low",
+        "ConfidenceReason": "P13 in FP3. Teammate COL P14 backs it up. But moved around between sessions (P9 to P13) and only 0.047s from the next car."
+      },
+      {
+        "Abbreviation": "COL",
+        "TeamName": "Alpine",
+        "GridPosition": 14,
+        "Predicted": 14.2,
+        "FantasyValue": 0.0,
+        "Price": 8.2,
+        "PickCategory": "Risk",
+        "DNFProb": 0.158,
+        "Confidence": "medium",
+        "ConfidenceReason": "P14 in FP3. Teammate GAS P13 backs it up and 0.077s clear of the next car. But moved around between sessions (P13 to P16)."
+      },
+      {
+        "Abbreviation": "SAI",
+        "TeamName": "Williams",
+        "GridPosition": 15,
+        "Predicted": 15.2,
+        "FantasyValue": 0.0,
+        "Price": 8.6,
+        "PickCategory": "Risk",
+        "DNFProb": 0.19,
+        "Confidence": "low",
+        "ConfidenceReason": "P15 in FP3. Teammate ALB P17 backs it up. But moved around between sessions (P11 to P15) and only 0.026s from the next car."
+      },
+      {
+        "Abbreviation": "BEA",
+        "TeamName": "Haas F1 Team",
+        "GridPosition": 16,
+        "Predicted": 16.2,
+        "FantasyValue": -7.5,
+        "Price": 5.0,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.29,
+        "Confidence": "low",
+        "ConfidenceReason": "P16 in FP3. Teammate CAM P18 backs it up. But moved around between sessions (P9 to P16) and only 0.026s from the next car."
+      },
+      {
+        "Abbreviation": "ALB",
+        "TeamName": "Williams",
+        "GridPosition": 17,
+        "Predicted": 17.2,
+        "FantasyValue": -7.5,
+        "Price": 3.2,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.38,
+        "Confidence": "high",
+        "ConfidenceReason": "P17 in FP3. Teammate SAI P15 backs it up, steady all weekend and 0.188s clear of the next car."
+      },
+      {
+        "Abbreviation": "CAM",
+        "TeamName": "Haas F1 Team",
+        "GridPosition": 18,
+        "Predicted": 18.2,
+        "FantasyValue": -7.5,
+        "Price": 4.2,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.233,
+        "Confidence": "high",
+        "ConfidenceReason": "P18 in FP3. Teammate BEA P16 backs it up, steady all weekend and 0.177s clear of the next car."
+      },
+      {
+        "Abbreviation": "ALO",
+        "TeamName": "Aston Martin",
+        "GridPosition": 19,
+        "Predicted": 19.2,
+        "FantasyValue": -7.5,
+        "Price": 3.6,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.461,
+        "Confidence": "high",
+        "ConfidenceReason": "P19 in FP3. Teammate STR P20 backs it up, steady all weekend and 0.177s clear of the next car."
+      },
+      {
+        "Abbreviation": "STR",
+        "TeamName": "Aston Martin",
+        "GridPosition": 20,
+        "Predicted": 20.2,
+        "FantasyValue": -7.5,
+        "Price": 3.0,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.6,
+        "Confidence": "high",
+        "ConfidenceReason": "P20 in FP3. Teammate ALO P19 backs it up, steady all weekend and 0.102s clear of the next car."
+      },
+      {
+        "Abbreviation": "BOT",
+        "TeamName": "Cadillac",
+        "GridPosition": 21,
+        "Predicted": 21.2,
+        "FantasyValue": -7.5,
+        "Price": 3.0,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.56,
+        "Confidence": "high",
+        "ConfidenceReason": "P21 in FP3. Teammate PER P22 backs it up, steady all weekend and 0.063s clear of the next car."
+      },
+      {
+        "Abbreviation": "PER",
+        "TeamName": "Cadillac",
+        "GridPosition": 22,
+        "Predicted": 22.0,
+        "FantasyValue": -7.5,
+        "Price": 3.0,
+        "PickCategory": "Avoid",
+        "DNFProb": 0.386,
+        "Confidence": "medium",
+        "ConfidenceReason": "P22 in FP3. Teammate BOT P21 backs it up and 0.063s clear of the next car. But moved around between sessions (P19 to P22)."
+      }
+    ],
+    "constructors": [
+      {
+        "name": "McLaren",
+        "price": 33.9,
+        "score": 78.5
+      },
+      {
+        "name": "Mercedes",
+        "price": 34.0,
+        "score": 61.0
+      },
+      {
+        "name": "Red Bull Racing",
+        "price": 34.0,
+        "score": 48.5
+      },
+      {
+        "name": "Ferrari",
+        "price": 29.7,
+        "score": 31.0
+      },
+      {
+        "name": "Racing Bulls",
+        "price": 19.2,
+        "score": 10.0
+      },
+      {
+        "name": "Audi",
+        "price": 13.4,
+        "score": 7.5
+      },
+      {
+        "name": "Alpine",
+        "price": 18.8,
+        "score": 3.0
+      },
+      {
+        "name": "Williams",
+        "price": 13.2,
+        "score": -6.5
+      },
+      {
+        "name": "Haas F1 Team",
+        "price": 11.8,
+        "score": -16.0
+      },
+      {
+        "name": "Cadillac",
+        "price": 3.0,
+        "score": -16.0
+      },
+      {
+        "name": "Aston Martin",
+        "price": 3.0,
+        "score": -16.0
+      }
+    ]
+  },
+  "optimal_team": {
+    "drivers": [
+      {
+        "Abbreviation": "PIA",
+        "TeamName": "McLaren",
+        "GridPosition": 3,
+        "Predicted": 3.0,
+        "FantasyValue": 27.0,
+        "Price": 23.1,
+        "PickCategory": "Safe"
+      },
+      {
+        "Abbreviation": "HAD",
+        "TeamName": "Red Bull Racing",
+        "GridPosition": 6,
+        "Predicted": 6.1,
+        "FantasyValue": 15.5,
+        "Price": 16.9,
+        "PickCategory": "Value"
+      },
+      {
+        "Abbreviation": "LIN",
+        "TeamName": "Racing Bulls",
+        "GridPosition": 9,
+        "Predicted": 9.2,
+        "FantasyValue": 5.0,
+        "Price": 8.2,
+        "PickCategory": "Risk"
+      },
+      {
+        "Abbreviation": "BOR",
+        "TeamName": "Audi",
+        "GridPosition": 10,
+        "Predicted": 10.2,
+        "FantasyValue": 2.5,
+        "Price": 7.6,
+        "PickCategory": "Risk"
+      },
+      {
+        "Abbreviation": "HUL",
+        "TeamName": "Audi",
+        "GridPosition": 12,
+        "Predicted": 12.2,
+        "FantasyValue": 0.0,
+        "Price": 7.2,
+        "PickCategory": "Risk"
+      }
+    ],
+    "constructors": [
+      {
+        "name": "McLaren",
+        "price": 33.9,
+        "score": 78.5
+      },
+      {
+        "name": "Cadillac",
+        "price": 3.0,
+        "score": 0.0
+      }
+    ],
+    "total_cost": 99.9,
+    "budget_remaining": 0.1,
+    "total_score": 128.5,
+    "boost_pick": {
+      "Abbreviation": "PIA",
+      "TeamName": "McLaren",
+      "GridPosition": 3,
+      "Predicted": 3.0,
+      "FantasyValue": 27.0,
+      "reason": "Starting P3 (Q3), predicted P3: front row, qualifying points already banked, safest 2x",
+      "alternatives": [
+        "HAD",
+        "LIN"
+      ]
+    }
+  },
+  "optimal_score": 128.5,
+  "limitless_team": {
+    "drivers": [
+      {
+        "Abbreviation": "NOR",
+        "TeamName": "McLaren",
+        "GridPosition": 1,
+        "Predicted": 1.0,
+        "FantasyValue": 40.0,
+        "Price": 26.6,
+        "PickCategory": "Safe"
+      },
+      {
+        "Abbreviation": "RUS",
+        "TeamName": "Mercedes",
+        "GridPosition": 2,
+        "Predicted": 1.9,
+        "FantasyValue": 31.5,
+        "Price": 27.2,
+        "PickCategory": "Safe"
+      },
+      {
+        "Abbreviation": "PIA",
+        "TeamName": "McLaren",
+        "GridPosition": 3,
+        "Predicted": 3.0,
+        "FantasyValue": 27.0,
+        "Price": 23.1,
+        "PickCategory": "Safe"
+      },
+      {
+        "Abbreviation": "VER",
+        "TeamName": "Red Bull Racing",
+        "GridPosition": 4,
+        "Predicted": 3.9,
+        "FantasyValue": 22.5,
+        "Price": 29.7,
+        "PickCategory": "Value"
+      },
+      {
+        "Abbreviation": "ANT",
+        "TeamName": "Mercedes",
+        "GridPosition": 5,
+        "Predicted": 4.8,
+        "FantasyValue": 19.0,
+        "Price": 28.0,
+        "PickCategory": "Value"
+      }
+    ],
+    "constructors": [
+      {
+        "name": "Mercedes",
+        "price": 34.0,
+        "score": 61.0
+      },
+      {
+        "name": "McLaren",
+        "price": 33.9,
+        "score": 78.5
+      }
+    ],
+    "total_cost": 202.5,
+    "budget_remaining": 796.5,
+    "total_score": 279.5,
+    "boost_pick": {
+      "Abbreviation": "NOR",
+      "TeamName": "McLaren",
+      "GridPosition": 1,
+      "Predicted": 1.0,
+      "FantasyValue": 40.0,
+      "reason": "Starting P1 (Q3), predicted P1: front row, qualifying points already banked, safest 2x",
+      "alternatives": [
+        "RUS",
+        "PIA"
+      ]
+    }
+  },
+  "limitless_score": 279.5,
+  "ownership": {
+    "drivers": {
+      "GAS": {
+        "selected_pct": 21.0,
+        "captain_pct": 1.0
+      },
+      "COL": {
+        "selected_pct": 20.0,
+        "captain_pct": 1.0
+      },
+      "ALO": {
+        "selected_pct": 10.0,
+        "captain_pct": 0.0
+      },
+      "STR": {
+        "selected_pct": 4.0,
+        "captain_pct": 0.0
+      },
+      "BOR": {
+        "selected_pct": 33.0,
+        "captain_pct": 0.0
+      },
+      "HUL": {
+        "selected_pct": 33.0,
+        "captain_pct": 0.0
+      },
+      "BOT": {
+        "selected_pct": 19.0,
+        "captain_pct": 0.0
+      },
+      "PER": {
+        "selected_pct": 21.0,
+        "captain_pct": 0.0
+      },
+      "HAM": {
+        "selected_pct": 18.0,
+        "captain_pct": 8.0
+      },
+      "LEC": {
+        "selected_pct": 25.0,
+        "captain_pct": 14.0
+      },
+      "OCO": {
+        "selected_pct": 11.0,
+        "captain_pct": 0.0
+      },
+      "HIR": {
+        "selected_pct": 0.0,
+        "captain_pct": 0.0
+      },
+      "BEA": {
+        "selected_pct": 52.0,
+        "captain_pct": 2.0
+      },
+      "CAM": {
+        "selected_pct": 1.0,
+        "captain_pct": 0.0
+      },
+      "NOR": {
+        "selected_pct": 9.0,
+        "captain_pct": 6.0
+      },
+      "PIA": {
+        "selected_pct": 9.0,
+        "captain_pct": 5.0
+      },
+      "ANT": {
+        "selected_pct": 37.0,
+        "captain_pct": 25.0
+      },
+      "RUS": {
+        "selected_pct": 21.0,
+        "captain_pct": 15.0
+      },
+      "LAW": {
+        "selected_pct": 29.0,
+        "captain_pct": 1.0
+      },
+      "TSU": {
+        "selected_pct": 0.0,
+        "captain_pct": 0.0
+      },
+      "LIN": {
+        "selected_pct": 43.0,
+        "captain_pct": 1.0
+      },
+      "VER": {
+        "selected_pct": 22.0,
+        "captain_pct": 16.0
+      },
+      "HAD": {
+        "selected_pct": 29.0,
+        "captain_pct": 3.0
+      },
+      "SAI": {
+        "selected_pct": 22.0,
+        "captain_pct": 1.0
+      },
+      "ALB": {
+        "selected_pct": 11.0,
+        "captain_pct": 0.0
+      }
+    },
+    "constructors": {
+      "Red Bull Racing": {
+        "selected_pct": 9.0,
+        "captain_pct": 0.0
+      },
+      "Mercedes": {
+        "selected_pct": 36.0,
+        "captain_pct": 0.0
+      },
+      "McLaren": {
+        "selected_pct": 10.0,
+        "captain_pct": 0.0
+      },
+      "Ferrari": {
+        "selected_pct": 39.0,
+        "captain_pct": 0.0
+      },
+      "Racing Bulls": {
+        "selected_pct": 33.0,
+        "captain_pct": 0.0
+      },
+      "Alpine": {
+        "selected_pct": 7.0,
+        "captain_pct": 0.0
+      },
+      "Audi": {
+        "selected_pct": 21.0,
+        "captain_pct": 0.0
+      },
+      "Williams": {
+        "selected_pct": 9.0,
+        "captain_pct": 0.0
+      },
+      "Haas F1 Team": {
+        "selected_pct": 23.0,
+        "captain_pct": 0.0
+      },
+      "Cadillac": {
+        "selected_pct": 9.0,
+        "captain_pct": 0.0
+      },
+      "Aston Martin": {
+        "selected_pct": 4.0,
+        "captain_pct": 0.0
+      }
+    }
+  },
+  "ownership_fetched_at": "2026-12-05T13:15:42.633479+00:00"
+}
