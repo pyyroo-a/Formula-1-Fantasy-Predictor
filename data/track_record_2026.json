@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "rows": [
   {
    "round": 13,
@@ -120,36 +120,48 @@
     "Hindsight best": 253.0
    },
    "why": {}
+  },
+  {
+   "round": 23,
+   "race": "Abu Dhabi Grand Prix",
+   "cells": {
+    "Locked": 95.0,
+    "FP3 order": 27.0,
+    "Most expensive": 140.4,
+    "Crowd": 59.0,
+    "Hindsight best": 282.0
+   },
+   "why": {}
   }
  ],
  "summary": {
   "Locked": {
-   "avg": 173.8,
-   "races": 9
+   "avg": 165.9,
+   "races": 10
   },
   "FP3 order": {
-   "avg": 169.8,
-   "races": 9,
-   "beaten": 6,
-   "of": 9
+   "avg": 155.5,
+   "races": 10,
+   "beaten": 7,
+   "of": 10
   },
   "Most expensive": {
-   "avg": 132.1,
-   "races": 9,
+   "avg": 133.0,
+   "races": 10,
    "beaten": 6,
-   "of": 9
+   "of": 10
   },
   "Crowd": {
-   "avg": 101.3,
-   "races": 3,
-   "beaten": 2,
-   "of": 3
+   "avg": 90.8,
+   "races": 4,
+   "beaten": 3,
+   "of": 4
   },
   "Hindsight best": {
-   "avg": 291.2,
-   "races": 9,
+   "avg": 290.3,
+   "races": 10,
    "beaten": 0,
-   "of": 9
+   "of": 10
   }
  }
 }

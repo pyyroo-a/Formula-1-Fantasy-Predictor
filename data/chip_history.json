@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "seasons": [
   2026
  ],
@@ -858,6 +858,47 @@
       {
        "season": 2026,
        "value": 15.1,
+       "who": null
+      }
+     ],
+     "seasons": 1
+    }
+   }
+  },
+  {
+   "track": "Yas Marina",
+   "name": "Abu Dhabi Grand Prix",
+   "round": 23,
+   "sprint": false,
+   "chips": {
+    "3x": {
+     "median": 65.0,
+     "values": [
+      {
+       "season": 2026,
+       "value": 65.0,
+       "who": "VER P4 to P1"
+      }
+     ],
+     "seasons": 1
+    },
+    "Limitless": {
+     "median": 97.0,
+     "values": [
+      {
+       "season": 2026,
+       "value": 97.0,
+       "who": null
+      }
+     ],
+     "seasons": 1
+    },
+    "No Negative": {
+     "median": 13.6,
+     "values": [
+      {
+       "season": 2026,
+       "value": 13.6,
        "who": null
       }
      ],

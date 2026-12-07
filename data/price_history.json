@@ -836,5 +836,9 @@
       "Cadillac": 3.0,
       "Aston Martin": 3.0
     }
+  },
+  "24": {
+    "drivers": {},
+    "constructors": {}
   }
 }
